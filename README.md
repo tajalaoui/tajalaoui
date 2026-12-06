@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/tajalaoui/tajalaoui/bfc8bd3a398157482a2292045929344fca8de7dd/assets/banner.svg" alt="Tajeddine Alaoui, software engineer in Casablanca, Morocco" width="100%">
+  <img src="https://raw.githubusercontent.com/tajalaoui/tajalaoui/5ae7082ba6f41989a3da7c57c4257d6e0103583e/assets/banner.svg" alt="Tajeddine Alaoui, software engineer in Casablanca, Morocco" width="100%">
 </p>
 
 <p align="center">
