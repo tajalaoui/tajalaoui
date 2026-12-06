@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Tajeddine Alaoui, software engineer in Marrakech, Morocco" width="100%">
+  <img src="assets/banner.svg" alt="Tajeddine Alaoui, software engineer in Casablanca, Morocco" width="100%">
 </p>
 
 <p align="center">
@@ -9,7 +9,7 @@
 
 ## 👋 Hi, I'm Tajeddine
 
-I'm a software engineer in Marrakech, Morocco. I build web apps with TypeScript, Vue and Nuxt on the front end, and Node.js and NestJS on the back end.
+I'm a software engineer in Casablanca, Morocco. I build web apps with TypeScript, Vue and Nuxt on the front end, and Node.js and NestJS on the back end.
 
 ## 🚀 Featured projects
 
