@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Tajeddine Alaoui, software engineer in Casablanca, Morocco" width="100%">
+  <img src="assets/banner.svg?v=2" alt="Tajeddine Alaoui, software engineer in Casablanca, Morocco" width="100%">
 </p>
 
 <p align="center">
